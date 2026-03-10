@@ -1,7 +1,7 @@
 {
   "name": "HttpClientHandlerApp",
   "version": "0.0.1",
-  "author": "Ionic Framework",
+  "author": "David Arellano",
   "homepage": "https://ionicframework.com/",
   "scripts": {
     "ng": "ng",
@@ -60,5 +60,6 @@
     "karma-jasmine-html-reporter": "~2.1.0",
     "typescript": "~5.9.0"
   },
-  "description": "An Ionic project"
+  "description": "An Ionic project",
+  "License":"MIT"
 }
