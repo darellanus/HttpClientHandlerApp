@@ -1,0 +1,24 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>ProductList</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+<ion-list>
+  <ion-list-header>
+    <ion-label>Productos</ion-label>
+  </ion-list-header>
+  @for (product of products; track product._id) {
+    <ion-item>
+      <ion-thumbnail>
+        <img [src]="product.image" [alt]="product.name"/>
+      </ion-thumbnail>
+      <ion-label>
+        <h2>{{product.name}}</h2>
+        <p>{{product.description}}</p>
+      </ion-label>
+    </ion-item>
+  }
+</ion-list>
+</ion-content>
